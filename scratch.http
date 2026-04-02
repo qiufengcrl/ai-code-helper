@@ -1,0 +1,18 @@
+### 测试后端服务健康检查
+GET http://localhost:8081/api/health
+Content-Type: application/json
+
+###
+
+### 测试 AI 聊天接口（SSE 流式）
+GET http://localhost:8081/api/ai/chat?memoryId=12345&userMessage=你好，请介绍一下你自己
+Accept: text/event-stream
+Cache-Control: no-cache
+
+###
+
+### 测试 PostgreSQL 连接（通过后端）
+### 启动项目后，查看日志确认是否成功连接到远程数据库
+### 应该看到：PGVector 向量存储初始化成功
+
+###
